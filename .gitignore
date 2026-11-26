@@ -1,0 +1,19 @@
+# Liste blanche : seul le jeu est versionné.
+/*
+!/.gitignore
+!/README.md
+!/index.html
+!/js/
+!/fonts/
+!/vendor/
+!/docs/
+/docs/*
+!/docs/capture.png
+!/Lancer.command
+.DS_Store
+Icon*
+__pycache__/
+node_modules/
+.env
+*.log
+*.bak
